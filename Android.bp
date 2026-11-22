@@ -17,6 +17,7 @@ package {
         "//frameworks/native/services/surfaceflinger:__subpackages__",
         "//frameworks/minikin:__subpackages__",
         "//frameworks/opt/wear/jni",
+        "//packages/apps/Alih",
         "//frameworks/rs",
         "//hardware/google/display:__subpackages__",
         "//hardware/interfaces/graphics/allocator/aidl/vts",
